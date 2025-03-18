@@ -4,8 +4,8 @@
 i'm a security analyst and researcher with a focus on ai-enabled threat vectors, including deepfakes and other social engineering attacks.
 
 
-## Objective
-i'm currently searching for a security team where i can leverage my threat hunting and monitoring skills as an analyst.
+## my goals
+this wiki documents my journey with various aspects of cyber, mostly defensively but not only defensively. some of these projects are completely self-directed, some of them document progress through a platform, some of them are about courses. 
 
 ## Skills
 
@@ -13,6 +13,7 @@ i'm currently searching for a security team where i can leverage my threat hunti
 |-----------------------------------------------|----------------------------|
 | SIEM Implementation and Log Analysis          | <a href="https://github.com/nalthea/nalthea/wiki/KQL">KC7</a>|
 | Kusto Query Language | <a href="https://github.com/nalthea/nalthea/wiki/KQL">KC7</a>|
+| AI-enabled threat research | <a href="
 
 ## Tools
 
@@ -46,6 +47,4 @@ i'm currently searching for a security team where i can leverage my threat hunti
 </div>
 
 
-## Projects
-- Detection Lab
-- SOC Automation Project
+
