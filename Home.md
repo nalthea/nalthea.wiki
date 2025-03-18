@@ -1,7 +1,7 @@
 # what's up it's naomi
 <a href="https://linkedin.com/in/naomi-a-jackson"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-i'm a security analyst and researcher trying to learn more.
+i'm a security analyst and researcher interested in novel threat vectors and their implications.
 
 ## my goals
 this wiki documents my journey with various aspects of cyber, mostly defensively but not only defensively. some of these projects are completely self-directed, some of them document progress through a platform, some of them are about courses. 
