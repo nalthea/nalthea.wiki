@@ -1,0 +1,56 @@
+# KC7
+
+## Introduction
+
+this page contains information about my work on KC7, a free online tryhackme-style site that focuses on using kusto query language in a way that mirrors SIEMs like azure sentinel.
+
+### FAQ
+
+#### Q: where can i find kc7?
+**A:** kc7cyber.com
+
+#### Q: how is this page ordered?
+**A:** each heading introduces a new scenario. these are all available at kc7cyber.com/modules. *note: i didn't begin documenting this until section 4 of the module a scandal in valdoria, so the first post jumps in there.*
+
+#### Q: i can't follow what you're doing!
+**A:** this isn't meant to be a walkthrough of kc7 or a how-to on how to use KQL; instead, i'm documenting my personal journey learning kusto. each screenshot shows the question i was asked and the queries i used to answer it, but usually it DOESN'T include the results of that query. i also don't include every question because some of them are trivial. usually, the screenshot explains itself, but i have included some occasional musings.  
+
+---
+
+## a scandal in valdoria
+
+![image](https://github.com/user-attachments/assets/f9faec83-6f03-4c99-abc9-98b9c9cf7578)  
+
+![image](https://github.com/user-attachments/assets/3f9c48f6-1eea-4ecb-8be7-e0e1026c4d28)  
+
+![image](https://github.com/user-attachments/assets/7a0d27c6-a413-4d5f-b18b-30fabab879e7)  
+
+![image](https://github.com/user-attachments/assets/f8b2ded2-e110-4e34-955f-5b68970d598c)  
+
+![image](https://github.com/user-attachments/assets/e1c6ccb7-f37f-4fed-b749-0c5b0d0aedc2)  
+*i want to narrow my search for discovery commands to after the initial c&c process ran. i need to do some research on kusto syntax to figure out how to cast to datetime.*  
+
+![image](https://github.com/user-attachments/assets/47d118bd-67d3-4254-87ae-5b1e97b711a8)  
+*easy to do, but this isn't the right direction. i don't see any discovery commands like whoami being run.*  
+
+![image](https://github.com/user-attachments/assets/cc20b975-cba0-45d2-bf7b-56297560ef8e)  
+*turns out the discovery commands were run before the plink process, which makes sense. plink isn't for interactive terminal work, it runs automated processes. the malicious macros on the .docx file would have established the initial c&c and plink is more like the payload. on a smaller note, each of these discovery commands are separated by several minutes. i wonder if that's realistic.*  
+
+![image](https://github.com/user-attachments/assets/0c833379-6ab6-4861-bd54-9291cae27085)  
+
+![image](https://github.com/user-attachments/assets/6c605bcb-1a62-43a5-abcd-b27f7f362403)  
+
+![image](https://github.com/user-attachments/assets/ea0636a5-0fae-47ca-83bf-59cd2896bcf9)  
+
+![image](https://github.com/user-attachments/assets/40ea9b38-127e-497a-8572-ab94bbb6f55a)  
+*wow, a useful error message. kusto is kinda goated for that*  
+
+![image](https://github.com/user-attachments/assets/c0b3996e-e6b0-45a2-9a0f-ec3918b85aaf)  
+
+![image](https://github.com/user-attachments/assets/6322c3cd-6b2a-409d-a9dd-559e82b07c4a)  
+
+![image](https://github.com/user-attachments/assets/9c091ca6-3274-419c-99e4-d43bfd2071e4)  
+
+---
+
+## [jojo's hospital](https://kc7cyber.com/go/JOJO)
