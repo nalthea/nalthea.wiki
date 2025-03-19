@@ -54,3 +54,67 @@ this page contains information about my work on KC7, a free online tryhackme-sty
 ---
 
 ## [jojo's hospital](https://kc7cyber.com/go/JOJO)
+
+![image](https://github.com/user-attachments/assets/040ac055-f683-4a4c-b5c5-e2ca36c72f25)
+
+![image](https://github.com/user-attachments/assets/8d1185d0-3205-49a8-a62c-4e25282e219a)
+
+![image](https://github.com/user-attachments/assets/151a87c6-2934-455e-97df-23612bb24639)
+
+![image](https://github.com/user-attachments/assets/78c088f7-3caa-40a9-9b81-bbb5fcf5f313)
+
+![image](https://github.com/user-attachments/assets/f0423f9d-e1f6-4d8d-ac6a-ea63d332f931)
+
+![image](https://github.com/user-attachments/assets/1b41359f-5cd4-487c-9c57-86cfec9388f3)
+
+![image](https://github.com/user-attachments/assets/e6c7b89a-78ff-4ec5-a3c1-ad321106148f)
+
+![image](https://github.com/user-attachments/assets/d989066c-1fb4-4448-828a-a74cd0bc8361)
+
+![image](https://github.com/user-attachments/assets/99af7f53-4a82-462b-81be-f5835975e5e3)
+
+![image](https://github.com/user-attachments/assets/733c5748-6df3-4082-84aa-eddb3c6b27e0)
+
+![image](https://github.com/user-attachments/assets/99913ecd-01e6-4e76-8945-bce4702d8c88)
+*decided to do some simple let statements to speed things up. it took a couple tries to get the syntax right, but it's satisfying to have a scalable command.*
+
+![image](https://github.com/user-attachments/assets/27b3da17-e0f4-47f5-95d4-f8e9538c049f)
+
+![image](https://github.com/user-attachments/assets/6823c9b8-b622-4abf-824c-4695d52d813f)
+*classic threat actor tpp. go to the website you want to hack and search "how do i hack this website." pretty sure that's how heartbleed worked*
+
+![image](https://github.com/user-attachments/assets/02e765cf-7743-4926-897f-83abea3c20b4)
+
+![image](https://github.com/user-attachments/assets/365a9a2b-3a12-486b-b008-ad4f934b163c)
+
+![image](https://github.com/user-attachments/assets/cccc6628-1796-4148-8008-f3e405b349a4)
+
+![image](https://github.com/user-attachments/assets/3cff3b22-3afc-4d01-99f4-eeef0461f61d)
+
+![image](https://github.com/user-attachments/assets/97f33945-73ab-498f-a25c-d21009b4d2eb)
+
+![image](https://github.com/user-attachments/assets/857c7d42-65dd-47a9-ae7c-87795f07285a)
+*not to nitpick every element of this silly little scenario, but why would the attackers continue to use their fake restaurant name in these files instead of using the real name? maybe they don't wanna get sued for intellectual property infringement*
+
+![image](https://github.com/user-attachments/assets/ca5af746-db91-4efe-ae37-dc0b38b1705b)
+
+![image](https://github.com/user-attachments/assets/1e90586f-52e1-4690-97e8-eb032b9cb485)
+*the questions often ask me to do something in a way that just feels stupid. why would i sort through every single process event when i know the name of the file?*
+
+![image](https://github.com/user-attachments/assets/a7b4ff31-e2c1-4283-8f58-c9b14d861056)
+
+![image](https://github.com/user-attachments/assets/7333e1dc-964c-4e52-b451-3ad13c477c41)
+
+![image](https://github.com/user-attachments/assets/deaf2a56-9ab5-4def-aee8-394bde5d9d0e)
+
+![image](https://github.com/user-attachments/assets/4da5d93b-1108-4f1f-8900-f1abcf17796a)
+
+![image](https://github.com/user-attachments/assets/b8dd27a8-b4fb-4f99-bce2-4cdbbe4564f4)
+
+![image](https://github.com/user-attachments/assets/6852a6d1-e300-4c8d-8db2-aa6ed98c0409)
+*guessed it would be a .txt file*
+
+![image](https://github.com/user-attachments/assets/c150f9bc-0931-474b-bdb9-92d848acd19c)
+
+
+
