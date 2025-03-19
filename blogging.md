@@ -1,5 +1,3 @@
-# musings
-
 ## introduction
 
 each of these headings is a self-contained post on some cyber topic of interest to me. some of these posts are fully-formed. some aren't.
