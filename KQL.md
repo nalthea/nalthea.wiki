@@ -7,7 +7,7 @@ this page contains information about my work on KC7, a free online tryhackme-sty
 ### FAQ
 
 #### Q: where can i find kc7?
-**A:** kc7cyber.com
+**A:** kc7cyber.com -- although i am not sure i recommend it generally. its approach to teaching is somewhat scattershot, and although it's useful to learn kql, i've found it starts to deviate and include questions relating to OSINT or MITRE that are poorly executed. i have more thoughts on the state of cybersecurity education in general, and a once the blog post exists i'll link it riiiiight...[here](nothingtoseehere.com)
 
 #### Q: how is this page ordered?
 **A:** each heading introduces a new scenario. these are all available at kc7cyber.com/modules. *note: i didn't begin documenting this until section 4 of the module a scandal in valdoria, so the first post jumps in there.*
