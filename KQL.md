@@ -116,5 +116,63 @@ this page contains information about my work on KC7, a free online tryhackme-sty
 
 ![image](https://github.com/user-attachments/assets/c150f9bc-0931-474b-bdb9-92d848acd19c)
 
+---
 
+## azure crest hospital 
+
+![image](https://github.com/user-attachments/assets/d84c855a-2594-4ce9-8356-9b9686da041b)
+
+![image](https://github.com/user-attachments/assets/cbf8df32-3c7d-40e8-af69-27808efbe548)
+
+![image](https://github.com/user-attachments/assets/c9ab5a1d-4bef-46de-a2ae-c16bb7b7694c)
+
+![image](https://github.com/user-attachments/assets/6c10f121-d5a3-4004-a112-4febf2c77c32)
+
+![image](https://github.com/user-attachments/assets/3b9da00e-e20a-44b3-a3b2-da50f0742797)
+
+![image](https://github.com/user-attachments/assets/c31abc85-d2b8-4257-a01d-3b19bd3e3866)
+
+![image](https://github.com/user-attachments/assets/5746ff4f-51cf-413f-9f81-82468abf4d33)
+
+![image](https://github.com/user-attachments/assets/ffc9ec3f-fec2-4b3b-beba-b22b19201cbc)
+
+![image](https://github.com/user-attachments/assets/2150867b-878c-403d-b04c-3e833d5b79ac)
+
+![image](https://github.com/user-attachments/assets/2d9426ea-7699-45f1-87e1-b636c602a8fb)
+
+![image](https://github.com/user-attachments/assets/51b492fc-ba4b-44cc-ac30-ff2e64585225)
+
+![image](https://github.com/user-attachments/assets/c8ed2775-1102-46f5-848a-9f97e43085d6)
+
+![image](https://github.com/user-attachments/assets/84ac3898-ad27-457f-99a7-2daa84eb2df9)
+
+![image](https://github.com/user-attachments/assets/d0293f6f-0a18-4e9f-a139-5070384599a7)
+
+![image](https://github.com/user-attachments/assets/a6b73c49-01cf-479e-9329-e0b61d7f8a22)
+
+![image](https://github.com/user-attachments/assets/952983e1-45b9-449c-9790-e4f3f8c908e5)
+*i don't know why it surprises me that there's things like url parsers built in to kql, but wow that's useful*
+
+![image](https://github.com/user-attachments/assets/c9428f36-b8fe-43ec-8ccd-9fc911b43159)
+
+![image](https://github.com/user-attachments/assets/fffaace5-a7cd-4629-8b16-ed7c6588e611)
+
+![image](https://github.com/user-attachments/assets/21ec57dc-83a3-43af-a547-ca6d3f08d745)
+
+![image](https://github.com/user-attachments/assets/99383adc-0001-4bdc-939d-ea16833fe1ab)
+*i love regex and i don't care who knows*
+
+![image](https://github.com/user-attachments/assets/31128e65-c66b-452c-add7-93ce9b569ba7)
+
+![image](https://github.com/user-attachments/assets/bd4bc8b3-9116-48c5-be38-83f8c392126b)
+
+![image](https://github.com/user-attachments/assets/97dab233-2130-40c6-b8ab-b7f18cfdf327)
+
+![image](https://github.com/user-attachments/assets/8272d6ed-4442-4997-be4e-1a0f11a7720a)
+
+![image](https://github.com/user-attachments/assets/68974d49-12f4-495f-8f24-066bb0d76fb0)
+
+![image](https://github.com/user-attachments/assets/44711263-a6b8-4529-99d4-ec35eee3c58d)
+
+*although there were plenty more questions, they started to not be about kql and instead be entirely unrelated questions about finding the twitter handles of cybersecurity personalities. this seems like a lazy waste of time to me, which is disappointing as someone who was interested in learning kql. if this is the last thing you see on this page, it's because KC7 has disappointed me.*
 
