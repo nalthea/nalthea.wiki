@@ -10,3 +10,20 @@ network diagrams might be one of those things i've read one million of but never
 
 ![image](https://github.com/user-attachments/assets/92776e65-9436-4966-a912-a21acaccc716)
 
+## [ELK Stack Introduction | Day 2](https://youtu.be/4AwBhXAW90Q?si=5jdE3abFeGegi_zG)
+
+this video is only informational, so in place of a sc of the finished product, here are my notes: 
+* elasticsearch, logstash, kibana
+* * the elk stack is the center of elastic's...stack
+* elasticsearch is a database to store logs
+* * esql: elasticsearch query language
+* * can use RESTful apis and json or a web interface using kibana
+* logstash collects telemetry and feeds it to elasticsearch
+* * beats can collect telemetry: file beat - logs, metric beat - metrics, packet beat - network data, winlog beat - windows events, audit beat - audit data, heartbeat beat - uptime
+* * these are made by elastic, they are lightweight and single-purpose
+* * elastic agent can also collect telemetry, weightier bc it's a single agent per host instead of a different beat for each type of data
+* * logstash can parse by fields with pre-made or custom parsers
+* kibana
+* * webconsole for searching through elasticsearch dbs
+* * lots of features: ML, alerting, queries, visualizations, reports and alerts
+* splunk equivalents: elasticsearch = indexer/search head, logstash = heavy forwarder, kibana = web gui (duh), beats/agent = universal forwarder
