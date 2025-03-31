@@ -13,6 +13,8 @@ this wiki documents my journey with various aspects of cyber, mostly defensively
 | SIEM Implementation and Log Analysis          | <a href="https://github.com/nalthea/nalthea/wiki/KQL">KC7</a>|
 | Kusto Query Language | <a href="https://github.com/nalthea/nalthea/wiki/KQL">KC7</a>|
 | AI-enabled threat research | <a href="https://github.com/nalthea/nalthea/wiki/blogging#dont-fear-the-deepfake">Deepfakery</a>|
+| ELK stack | <a href="https://github.com/nalthea/nalthea/wiki/MyDFIR-30%E2%80%90day-SOC-Challenge">SOC Challenge</a>|
+| Network Diagramming | <a href="https://github.com/nalthea/nalthea/wiki/MyDFIR-30%E2%80%90day-SOC-Challenge">SOC Challenge</a>|
 
 ## Tools
 
