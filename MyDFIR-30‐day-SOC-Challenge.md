@@ -27,3 +27,33 @@ this video is only informational, so in place of a sc of the finished product, h
 * * webconsole for searching through elasticsearch dbs
 * * lots of features: ML, alerting, queries, visualizations, reports and alerts
 * splunk equivalents: elasticsearch = indexer/search head, logstash = heavy forwarder, kibana = web gui (duh), beats/agent = universal forwarder
+
+## [Elasticsearch Setup Tutorial | Day 3](https://youtu.be/ypXARA5Uk4I?si=ROAalX7hzDnTndTb)
+
+setting up eleasticsearch. i've done this before for integration with wazuh, the only difference being i did it on digitalocean and not vultr. i'm gonna guess it works almost exactly the same way. 
+
+![image](https://github.com/user-attachments/assets/551ca3bd-8f28-418d-82b7-a40d4405728e)
+> first step of course is to make the vpc. in the video, he uses vultr's vpc 2.0, but if you try to make one now it flashes that they are discontinuing vpc 2.0 and are migrating all of those features back into their original vpc feature. how exhausting. anyway, i'm making an og vpc for this reason. i don't think it will matter even one tiny bit. side note, god it must sting to be a new jerseyite and see your proud state submissed to the devouring god of new york. that's the empire state for ya baby.
+
+
+![image](https://github.com/user-attachments/assets/8318b957-8a76-4fb7-a7de-67575947cde9)
+>oh, you recommend using the automatic ip range generator, vultr? i guess i like to live dangerously. anyway gotta make sure the ip range actually matches what my network diagram said it would be. 
+
+![image](https://github.com/user-attachments/assets/4b8578c8-fd8d-41ab-83cd-c8788068cdab)
+>this is a bizarre new interface that i haven't seen on any other cloud provider. instead of being able to configure the machine just by, you know, picking the things you want, you have to search through all these available "plans," each of which is an individual vm with different hardware setting preconfigured. i can't think of why anyone would possibly want this. is this even easier for vultr than just spinning up new vms? are these vms already running? if that's the case, you should have this list hidden and let me choose what i want then match me to a machine, not force me to literally scroll through a million different hardware configs to find the one i want. 
+
+![image](https://github.com/user-attachments/assets/1b8a7d9c-d32e-4f23-8456-ef9178ff929a)
+>okay i get the filtering feature. i suppose it's not any less efficient than the other gui, it just seems less intuitive. whatever, machine chosen.
+
+![image](https://github.com/user-attachments/assets/54babf7b-082e-4de8-8ee0-96c2daefddac)
+>i'm in the mainframe. hack the planet etc.
+
+![image](https://github.com/user-attachments/assets/9177ff3a-dd10-4471-9500-cbfe1ca94ea3)
+>not gonna let you see my firewall rules you sillies but i do have one so don't even try it and by "it" i mean log into this server that has absolutely nothing on it and almost certainly doesn't exist by the time you're reading this.
+
+![image](https://github.com/user-attachments/assets/8d5b9ec2-7824-43f5-ac54-ad9d3cff2950)
+>hey wanna hear a joke i just came up with? query=$(systemctl status refrigerator.service); TRY CATCH. i'm sure if you're actually good at bash you could come up with a better version. anyway day done.
+
+
+
+
