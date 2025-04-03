@@ -54,6 +54,36 @@ setting up eleasticsearch. i've done this before for integration with wazuh, the
 ![image](https://github.com/user-attachments/assets/8d5b9ec2-7824-43f5-ac54-ad9d3cff2950)
 >hey wanna hear a joke i just came up with? query=$(systemctl status refrigerator.service); TRY CATCH. i'm sure if you're actually good at bash you could come up with a better version. anyway day done.
 
+## [Kibana Setup Tutorial | Day 3](https://youtu.be/tXwMoBbrkYw?si=Rdc9kiDk5AwuHEqp)
 
+![image](https://github.com/user-attachments/assets/adecf167-60c4-4b74-bad5-06f503999452)
+
+![image](https://github.com/user-attachments/assets/275968b3-914f-4cb9-8149-6ed13d6e65ee)
+
+![image](https://github.com/user-attachments/assets/9e6253d1-3135-42ae-924d-dd420090e762)
+>ip censored 
+
+![image](https://github.com/user-attachments/assets/678ebe5f-23ce-4a9d-974a-8b981ba0d96a)
+
+![image](https://github.com/user-attachments/assets/40fa86b7-7cde-4db6-a1da-6a599a05f21f)
+
+![image](https://github.com/user-attachments/assets/38e90669-cf42-4d63-bb3b-c259b8e88d1e)
+![image](https://github.com/user-attachments/assets/f9bfd1be-bbb9-429f-8403-3fde7b1a8da9)
+>couple of firewall rules and we are in there. yes: i know the port rules do not follow the principle of least privilege. i'm simply being lazy.
+
+![image](https://github.com/user-attachments/assets/6fbfc995-304b-4c01-8688-da8669c188a4)
+>i don't think i've ever seen 2fa via terminal. that's cool.
+
+![image](https://github.com/user-attachments/assets/6465bed8-c3dd-4881-a102-41e62a31776f)
+>okay now we're actually in
+
+![image](https://github.com/user-attachments/assets/98c05cd4-0e5c-4b69-a1d5-4e8c579970d5)
+>when i opened this page, i actually didn't see this error at first (it was off to the side, they changed the layout since the video). instead, i saw a "you don't have privilege" alert which really threw me off--i thought i was the superuser
+
+![image](https://github.com/user-attachments/assets/8d20674e-30b9-4cc4-af41-0cba8c8b2ef1)
+>that's right folks she ran the bin/kibana-encryption-keys command
+
+![image](https://github.com/user-attachments/assets/d33ea3b4-4079-4b6e-abc1-d28fd7b8feaf)
+>and after adding the keys, no more privilege problems. perfect
 
 
