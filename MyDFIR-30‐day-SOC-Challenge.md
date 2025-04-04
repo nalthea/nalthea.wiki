@@ -86,4 +86,10 @@ setting up eleasticsearch. i've done this before for integration with wazuh, the
 ![image](https://github.com/user-attachments/assets/d33ea3b4-4079-4b6e-abc1-d28fd7b8feaf)
 >and after adding the keys, no more privilege problems. perfect
 
+## [Windows Server 2022 Installation | Day 5](https://youtu.be/nBlCuLMq-zA?si=MnGvVR_1PWEIb9fy)
 
+![image](https://github.com/user-attachments/assets/20d4475a-0616-4913-b9d9-b15493dff87f)
+>so, server started but not added to the vpc. but why? like, i understand that removing the server from the vpc is safer. but why have me draw a diagram at first that was wrong? this doesn't feel like an adaptation to a new problem, this feels like i was given intentionally incorrect information that led me to believe something wrong. whatever i'm just salty because i've been working on tryhackme and running into crazy bugs that prevent me from continuing, but we persevere i guess. 
+
+![image](https://github.com/user-attachments/assets/0251d463-edee-47a3-a0b6-e4f567a6f76f)
+>super easy! and i've never used the actual remote desktop app on windows, so again another new fun thing. 
