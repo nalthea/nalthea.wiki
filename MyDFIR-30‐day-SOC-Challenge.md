@@ -13,20 +13,36 @@ network diagrams might be one of those things i've read one million of but never
 ## [ELK Stack Introduction | Day 2](https://youtu.be/4AwBhXAW90Q?si=5jdE3abFeGegi_zG)
 
 this video is only informational, so in place of a sc of the finished product, here are my notes: 
-* elasticsearch, logstash, kibana
-* * the elk stack is the center of elastic's...stack
-* elasticsearch is a database to store logs
-* * esql: elasticsearch query language
-* * can use RESTful apis and json or a web interface using kibana
-* logstash collects telemetry and feeds it to elasticsearch
-* * beats can collect telemetry: file beat - logs, metric beat - metrics, packet beat - network data, winlog beat - windows events, audit beat - audit data, heartbeat beat - uptime
-* * these are made by elastic, they are lightweight and single-purpose
-* * elastic agent can also collect telemetry, weightier bc it's a single agent per host instead of a different beat for each type of data
-* * logstash can parse by fields with pre-made or custom parsers
-* kibana
-* * webconsole for searching through elasticsearch dbs
-* * lots of features: ML, alerting, queries, visualizations, reports and alerts
-* splunk equivalents: elasticsearch = indexer/search head, logstash = heavy forwarder, kibana = web gui (duh), beats/agent = universal forwarder
+* elasticsearch, logstash, kibana  
+  * the elk stack is the center of elastic's...stack
+
+* elasticsearch is a database to store logs  
+  * esql: elasticsearch query language  
+  * can use RESTful APIs and JSON or a web interface using Kibana
+
+* logstash collects telemetry and feeds it to elasticsearch  
+  * beats can collect telemetry:
+    * filebeat – logs  
+    * metricbeat – metrics  
+    * packetbeat – network data  
+    * winlogbeat – Windows events  
+    * auditbeat – audit data  
+    * heartbeat – uptime
+  * these are made by elastic, they are lightweight and single-purpose  
+  * elastic agent can also collect telemetry  
+    * weightier because it’s a single agent per host instead of a different beat for each type of data  
+  * logstash can parse by fields with pre-made or custom parsers
+
+* kibana  
+  * web console for searching through elasticsearch DBs  
+  * lots of features: ML, alerting, queries, visualizations, reports, and alerts
+
+* splunk equivalents:  
+  * elasticsearch = indexer / search head  
+  * logstash = heavy forwarder  
+  * kibana = web GUI (duh)  
+  * beats / agent = universal forwarder
+
 
 ## [Elasticsearch Setup Tutorial | Day 3](https://youtu.be/ypXARA5Uk4I?si=ROAalX7hzDnTndTb)
 
@@ -93,3 +109,19 @@ setting up eleasticsearch. i've done this before for integration with wazuh, the
 
 ![image](https://github.com/user-attachments/assets/0251d463-edee-47a3-a0b6-e4f567a6f76f)
 >super easy! and i've never used the actual remote desktop app on windows, so again another new fun thing. 
+
+## [Elastic Agent and Fleet Server Introduction | Day 6](https://youtu.be/0WklP6ZsP1g?si=vCw9b8VPpHrqqUpK)
+another informational video (steven really wanted to hit that round number of 30 days for this one). here are my notes:
+* 3 options for configuring agents deployed on many machines:
+  * manually configure
+    * why would you ever do this 
+  * use group policy
+    * this is what i'm more familiar with as an azure user
+  * fleet-managed
+    * this is what we'll be doing here, i imagine
+* the elastic agent
+  * can be installed standalone or as a fleet managed
+  * recapping agent vs. beat
+* fleet server
+  * connects elastic agent to a "fleet" allowing you to update the agents as a policy
+* this was a non-video lmao he was just recapping things we already talked about. steven you realllllly wanted it to be 30 days hahaha
